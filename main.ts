@@ -661,4 +661,6 @@ function main(): void {
 
 export { solveOne, solveOptimal, solveCube, buildAllTables, invertCubie, ROTATIONS, rotateCubie, rotFaceIndex, flatFromCubie, applyMoveInPlace, main };
 
+main();
+
 
