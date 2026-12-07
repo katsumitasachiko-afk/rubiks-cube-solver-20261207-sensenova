@@ -646,11 +646,11 @@ function main(): void {
     const cube = cubieFromFacelets(facelets);
     if (!cube) continue;
     let sol: number[] | null = null;
-    for (const md of [10, 11]) {
-      sol = solveCube(cube, tables, md, 8000000);
+    for (const md of [10, 11, 12]) {
+      sol = solveCube(cube, tables, md, 12000000);
       if (sol && sol.length <= 16) break;
     }
-    if (!sol) sol = solveCube(cube, tables, 12, 16000000);
+    if (!sol) sol = solveCube(cube, tables, 12, 20000000);
     const moves = (sol || []).map((m) => MOVE_NAME[m]).join(' ');
     const outDir = join(outputDir, id);
     mkdirSync(outDir, { recursive: true });
